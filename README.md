@@ -1,4 +1,4 @@
-# Quantitative finance in C++
+# Computational Finance in C++
 
 **Doris Lee** · FRE-GY 6883 · Fall 2026
 
@@ -17,8 +17,8 @@ Of 2,414 stocks retained after sector trimming, **2,411 had all 61 prices** need
 Use Linux, a C++17 compiler, GNU Make and Python 3. The team demo also needs libcurl development headers. Both commands run offline.
 
 ```bash
-git clone https://github.com/lyun59/quant-finance-cpp.git
-cd quant-finance-cpp
+git clone https://github.com/lyun59/computational-finance-cpp.git
+cd computational-finance-cpp
 make demo       # Run the event study on synthetic prices with one missing close
 make -j2 check  # Build and test all 12 individual programs
 ```
