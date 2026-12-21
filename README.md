@@ -55,6 +55,8 @@ Each folder builds independently with `make build/HW01` from the repository root
 
 [Tests](tests/) check the printed examples for HW01–09, payoff identities and boundaries for HW04–05, and broad numerical ranges for the stochastic examples. HW08 assumes a suitable bracket and initial guess. Its stopping rules do not guarantee a small price residual for arbitrary functions.
 
-## Credits
+## Acknowledgments
+
+I completed these exercises and the team project as part of **FRE-GY 6883 — Financial Computing**, taught by **Professor Song Tang** at the NYU Tandon School of Engineering in Fall 2026.
 
 The exercises build on course examples. HW09 adapts Daniel Duffy's *Introduction to C++ for Financial Engineers* example and retains its original Datasim copyright notices. See [team contributions](TeamProject/MEMBER_TASKS.md) and [AI use in the team project](TeamProject/AI_Usage_Disclosure.md). OpenAI Codex assisted with portfolio documentation, the unified build, tests, synthetic demo and chart.
