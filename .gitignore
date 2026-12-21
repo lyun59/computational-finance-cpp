@@ -1,0 +1,14 @@
+/build/
+*.o
+*.log
+.env*
+*token*.txt
+*.key
+*.pem
+*.csv
+*.onnx
+cache/
+third_party/
+eventstudy
+validate_model
+.DS_Store

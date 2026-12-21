@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 456" width="1040" height="456" role="img" aria-labelledby="title desc">
+<title id="title">Cumulative average abnormal log returns relative to IWV</title>
+<desc id="desc">The three sector-ranked groups separate on day zero. At day 30 the Beat, Meet and Miss groups end at -0.44%, -2.35% and -8.98%.</desc>
+<rect width="1040" height="456" rx="12" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif" fill="#173451">
+<text x="32" y="36" font-weight="bold" font-size="23">Russell 3000 earnings  ·  Q2 2026</text>
+<text x="32" y="62" font-size="17">Cumulative average abnormal log return vs. IWV</text>
+<text x="1006" y="36" text-anchor="end" font-size="16">2,411 stocks  /  1,000 draws per group</text>
+<path d="M84 379H851" stroke="#dce6ef" /><text x="70" y="385" text-anchor="end" font-size="16">-10%</text>
+<path d="M84 337H851" stroke="#dce6ef" /><text x="70" y="343" text-anchor="end" font-size="16">-8%</text>
+<path d="M84 295H851" stroke="#dce6ef" /><text x="70" y="301" text-anchor="end" font-size="16">-6%</text>
+<path d="M84 253H851" stroke="#dce6ef" /><text x="70" y="259" text-anchor="end" font-size="16">-4%</text>
+<path d="M84 211H851" stroke="#dce6ef" /><text x="70" y="217" text-anchor="end" font-size="16">-2%</text>
+<path d="M84 169H851" stroke="#8da4b8" /><text x="70" y="175" text-anchor="end" font-size="16">0%</text>
+<path d="M84 127H851" stroke="#dce6ef" /><text x="70" y="133" text-anchor="end" font-size="16">2%</text>
+<path d="M84 85H851" stroke="#dce6ef" /><text x="70" y="91" text-anchor="end" font-size="16">4%</text>
+<text x="84" y="407" font-size="16" text-anchor="middle">-29</text>
+<text x="201" y="407" font-size="16" text-anchor="middle">-20</text>
+<text x="331" y="407" font-size="16" text-anchor="middle">-10</text>
+<text x="461" y="407" font-size="16" text-anchor="middle">0</text>
+<text x="591" y="407" font-size="16" text-anchor="middle">+10</text>
+<text x="721" y="407" font-size="16" text-anchor="middle">+20</text>
+<text x="851" y="407" font-size="16" text-anchor="middle">+30</text>
+<path d="M461 85V379" stroke="#6a7a8d" stroke-dasharray="5 4"/><text x="465" y="438" text-anchor="middle" font-size="16">Trading days relative to the earnings event</text>
+<polyline points="84,157.77 97,146.30 110,141.79 123,138.87 136,131.45 149,124.59 162,127.02 175,131.01 188,128.35 201,136.31 214,140.17 227,138.60 240,143.29 253,142.39 266,143.66 279,144.99 292,147.52 305,150.02 318,158.12 331,155.53 344,153.11 357,150.53 370,146.91 383,145.27 396,150.06 409,151.97 422,153.03 435,153.78 448,152.12 461,109.47 474,114.26 487,115.00 500,114.11 513,111.07 526,113.83 539,112.78 552,116.63 565,114.65 578,116.07 591,118.48 604,121.57 617,121.75 630,124.34 643,126.16 656,129.04 669,131.21 682,135.73 695,138.57 708,141.06 721,144.39 734,147.97 747,151.26 760,155.22 773,157.23 786,158.63 799,158.74 812,158.59 825,165.76 838,170.88 851,178.17" stroke="#007567" stroke-width="3.5" fill="none" stroke-linejoin="round"/><circle cx="851" cy="178.167571" r="4" fill="#007567"/><text x="867" y="184.167571" fill="#007567" font-size="18" font-weight="bold">Beat  -0.44%</text>
+<polyline points="84,160.90 97,156.23 110,153.47 123,150.92 136,149.95 149,146.30 162,145.68 175,143.93 188,146.16 201,146.76 214,143.06 227,145.90 240,150.49 253,156.13 266,153.44 279,149.35 292,149.00 305,149.43 318,151.50 331,149.91 344,149.35 357,145.55 370,145.32 383,139.73 396,133.48 409,135.95 422,134.01 435,135.89 448,140.40 461,144.26 474,148.29 487,152.83 500,149.46 513,151.24 526,150.96 539,152.65 552,156.97 565,156.22 578,154.09 591,152.86 604,154.40 617,156.56 630,152.07 643,156.53 656,161.95 669,165.05 682,165.99 695,166.19 708,170.31 721,175.42 734,177.20 747,182.73 760,190.11 773,193.72 786,195.44 799,198.43 812,201.77 825,205.48 838,212.32 851,218.35" stroke="#2950ad" stroke-width="3.5" fill="none" stroke-linejoin="round"/><circle cx="851" cy="218.35336" r="4" fill="#2950ad"/><text x="867" y="224.35336" fill="#2950ad" font-size="18" font-weight="bold">Meet  -2.35%</text>
+<polyline points="84,163.91 97,153.33 110,150.76 123,152.67 136,152.23 149,152.91 162,152.54 175,155.44 188,159.41 201,163.13 214,167.07 227,170.97 240,177.97 253,182.37 266,180.06 279,181.81 292,181.11 305,186.32 318,191.50 331,191.59 344,191.51 357,182.82 370,183.17 383,177.28 396,176.33 409,179.63 422,182.78 435,181.22 448,188.08 461,250.90 474,263.85 487,269.13 500,264.40 513,263.37 526,265.97 539,266.62 552,268.88 565,268.81 578,267.33 591,263.62 604,264.25 617,268.06 630,271.28 643,270.09 656,273.64 669,279.09 682,286.40 695,289.95 708,292.80 721,298.56 734,303.73 747,306.82 760,313.24 773,321.28 786,329.02 799,329.53 812,335.08 825,343.59 838,349.14 851,357.67" stroke="#b34118" stroke-width="3.5" fill="none" stroke-linejoin="round"/><circle cx="851" cy="357.67219" r="4" fill="#b34118"/><text x="867" y="363.67219" fill="#b34118" font-size="18" font-weight="bold">Miss  -8.98%</text>
+</g></svg>
